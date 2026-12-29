@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+joblib
+nltk
+tldextract
+pydantic
+sqlalchemy
+python-multipart
+jinja2
+requests
